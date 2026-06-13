@@ -1,0 +1,99 @@
+package androidx.datastore.preferences.protobuf;
+
+import java.util.AbstractList;
+import java.util.Collection;
+import java.util.List;
+import java.util.RandomAccess;
+
+/* JADX INFO: renamed from: androidx.datastore.preferences.protobuf.b */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class AbstractC0920b extends AbstractList implements InterfaceC0958w {
+
+    /* JADX INFO: renamed from: f */
+    public boolean f2572f;
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean addAll(Collection collection) {
+        m1931g();
+        return super.addAll(collection);
+    }
+
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final void clear() {
+        m1931g();
+        super.clear();
+    }
+
+    @Override // java.util.AbstractList, java.util.Collection, java.util.List
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof List)) {
+            return false;
+        }
+        if (!(obj instanceof RandomAccess)) {
+            return super.equals(obj);
+        }
+        List list = (List) obj;
+        int size = size();
+        if (size != list.size()) {
+            return false;
+        }
+        for (int i3 = 0; i3 < size; i3++) {
+            if (!get(i3).equals(list.get(i3))) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /* JADX INFO: renamed from: g */
+    public final void m1931g() {
+        if (!this.f2572f) {
+            throw new UnsupportedOperationException();
+        }
+    }
+
+    @Override // java.util.AbstractList, java.util.Collection, java.util.List
+    public final int hashCode() {
+        int size = size();
+        int iHashCode = 1;
+        for (int i3 = 0; i3 < size; i3++) {
+            iHashCode = (iHashCode * 31) + get(i3).hashCode();
+        }
+        return iHashCode;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public abstract Object remove(int i3);
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean remove(Object obj) {
+        m1931g();
+        int iIndexOf = indexOf(obj);
+        if (iIndexOf == -1) {
+            return false;
+        }
+        remove(iIndexOf);
+        return true;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean removeAll(Collection collection) {
+        m1931g();
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean retainAll(Collection collection) {
+        m1931g();
+        return super.retainAll(collection);
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public final boolean addAll(int i3, Collection collection) {
+        m1931g();
+        return super.addAll(i3, collection);
+    }
+}

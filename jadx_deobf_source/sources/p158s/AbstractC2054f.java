@@ -1,0 +1,16 @@
+package p158s;
+
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.os.Handler;
+
+/* JADX INFO: renamed from: s.f */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class AbstractC2054f {
+    /* JADX INFO: renamed from: a */
+    public static Intent m3911a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, Handler handler, int i3) {
+        return context.registerReceiver(broadcastReceiver, intentFilter, str, handler, i3);
+    }
+}

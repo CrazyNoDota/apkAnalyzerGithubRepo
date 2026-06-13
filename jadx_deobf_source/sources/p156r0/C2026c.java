@@ -1,0 +1,32 @@
+package p156r0;
+
+import p128k.AbstractC1664d0;
+import p163t1.C2075c;
+import p163t1.InterfaceC2076d;
+import p163t1.InterfaceC2077e;
+import p166u0.C2098d;
+import p173w1.C2119a;
+import p173w1.InterfaceC2123e;
+
+/* JADX INFO: renamed from: r0.c */
+/* JADX INFO: loaded from: classes.dex */
+public final class C2026c implements InterfaceC2076d {
+
+    /* JADX INFO: renamed from: a */
+    public static final C2026c f5578a = new C2026c();
+
+    /* JADX INFO: renamed from: b */
+    public static final C2075c f5579b = new C2075c("eventsDroppedCount", AbstractC1664d0.m3556f(AbstractC1664d0.m3555e(InterfaceC2123e.class, new C2119a(1))));
+
+    /* JADX INFO: renamed from: c */
+    public static final C2075c f5580c = new C2075c("reason", AbstractC1664d0.m3556f(AbstractC1664d0.m3555e(InterfaceC2123e.class, new C2119a(3))));
+
+    @Override // p163t1.InterfaceC2073a
+    /* JADX INFO: renamed from: a */
+    public final void mo742a(Object obj, Object obj2) {
+        C2098d c2098d = (C2098d) obj;
+        InterfaceC2077e interfaceC2077e = (InterfaceC2077e) obj2;
+        interfaceC2077e.mo3918e(f5579b, c2098d.f5706a);
+        interfaceC2077e.mo3916c(f5580c, c2098d.f5707b);
+    }
+}

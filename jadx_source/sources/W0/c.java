@@ -1,0 +1,6 @@
+package W0;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface c {
+    void c(h hVar);
+}

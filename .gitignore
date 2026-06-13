@@ -1,0 +1,6 @@
+# Local extraction toolchain (downloaded JDK + JADX, hundreds of MB, exceeds GitHub limits)
+.tools/
+
+# OS
+.DS_Store
+Thumbs.db
